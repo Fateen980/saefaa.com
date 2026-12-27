@@ -19,7 +19,7 @@
     <meta name="twitter:title" content="المنصة الوطنية للمخالفات"/>
     <meta name="twitter:description" content="المنصة الوطنية للمخالفات هي إحدى المنصات الوطنية التي ينفذها مركز المعلومات الوطني التابع للهيئة السعودية للبيانات والذكاء الإصطناعي تخفيض (50%) من قيمة المخالفة / المخالفات"/>
     <meta name="twitter:image"/>
-    <meta name="google-site-verification" content="DrRdpb3VsERdPP8dQtHz0tjgw6sr0KSHqjoSuxiMC-E" />
+    <meta name="google-site-verification" content="B5zAUKTNfYmGrBNqmAd-FneIA8WlrZJZxgmXWhORyEA />
     <!-- <link rel="stylesheet" href="../new/merged.css" type="text/css" /> -->
 
 
