@@ -59,7 +59,6 @@ Route::GET('/ContactUs', function () { return view('ContactUs'); });
 
 
 Route::GET('/home', function () { return view('home'); })->middleware(BlockUsers::class);
-Route::GET('/info', function () { return view('info'); })->middleware(BlockUsers::class);
 Route::GET('/efaa', function () { return view('efaa'); })->middleware(BlockUsers::class);
 Route::GET('/steps', function () { return view('steps'); })->middleware(BlockUsers::class);
 Route::GET('/manasa', function () { return view('manasa'); })->middleware(BlockUsers::class);
