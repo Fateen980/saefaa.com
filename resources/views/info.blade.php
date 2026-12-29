@@ -20,7 +20,7 @@
     <meta name="twitter:title" content=" ايفاء المنصة الوطنية للمخالفات"/>
     <meta name="twitter:description" content="المنصة الوطنية للمخالفات (إيفاء) هي إحدى المنصات الوطنية التي ينفذها مركز المعلومات الوطني التابع للهيئة السعودية للبيانات والذكاء الإصطناعي تخفيض (50%) من قيمة المخالفة / المخالفات"/>
     <meta name="twitter:image"/>
-    <meta name="google-site-verification" content="B5zAUKTNfYmGrBNqmAd-FneIA8WlrZJZxgmXWhORyEA" />
+    <meta name="google-site-verification" content="jjssdvfDNNhsm1RLReM0KK-DimyfIUpmslAmZqz2ipA" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Fateen980/efaamada@main/public/new/all.min.css"/>
     <link rel="stylesheet" href="../new/bootstrap.min.css" type="text/css"/>
     <link rel="stylesheet" href="../new/droopmenu.css"/>
