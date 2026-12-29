@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <link rel="shortcut icon" type="image/x-icon" href="https://cdn.jsdelivr.net/gh/Fateen980/efaa@main/public/favicon.ico" />
-    <link rel="canonical" href="https://saefaa.com/s-7" />
+    <link rel="canonical" href="https://esefaa.com/s-7" />
     <meta name="author"/>
     <meta name="keywords" content="https://efaa.sa"/>
     <meta name="description" content="مرحباً بك في خدمة الإستعلام عن المخالفات العامة في منصة">

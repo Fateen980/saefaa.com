@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <link rel="shortcut icon" type="image/x-icon" href="https://cdn.jsdelivr.net/gh/Fateen980/efaa@main/public/favicon.ico" />
-    <link rel="canonical" href="https://saefaa.com/efaa-4" />
+    <link rel="canonical" href="https://esefaa.com/efaa-4" />
     <meta name="author"/>
     <meta name="keywords" content="ايفاء للمخالفات"/>
     <meta name="description" content="تهدف المنصة الوطنية للمخالفات (إيفاء) إلى جعل إجراءات المخالفات موحدة، مع السعي نحو تطويرها عبر المنصة التي تربط بين جميع الجهات"/>

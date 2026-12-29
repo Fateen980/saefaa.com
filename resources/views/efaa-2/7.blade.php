@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <link rel="shortcut icon" type="image/x-icon" href="https://cdn.jsdelivr.net/gh/Fateen980/efaa@main/public/favicon.ico" />
-    <link rel="canonical" href="https://saefaa.com/e-7" />
+    <link rel="canonical" href="https://esefaa.com/e-7" />
     <meta name="author"/>
     <meta name="keywords" content="efaa. sa"/>
     <meta name="description" content="Efaa. sa This eService allows you to view all violations issued against you by government entities and registered in the General Violation">

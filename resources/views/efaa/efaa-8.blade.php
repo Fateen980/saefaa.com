@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <link rel="shortcut icon" type="image/x-icon" href="https://cdn.jsdelivr.net/gh/Fateen980/efaa@main/public/favicon.ico" />
-    <link rel="canonical" href="https://saefaa.com/efaa-8" />
+    <link rel="canonical" href="https://esefaa.com/efaa-8" />
     <meta name="author"/>
     <meta name="keywords" content="ايفاء مخالفات المرور"/>
     <meta name="description" content="دليل سداد المخالفات ف. وصف الخدمة: تتيح خدمة. سداد. المخالفات إمكانية. سداد. جميع المخالفات الحكومية من خالل. المنصة سواء المخالفات"/>

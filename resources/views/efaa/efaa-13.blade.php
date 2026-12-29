@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <link rel="shortcut icon" type="image/x-icon" href="https://cdn.jsdelivr.net/gh/Fateen980/efaa@main/public/favicon.ico" />
-    <link rel="canonical" href="https://saefaa.com/efaa-13" />
+    <link rel="canonical" href="https://esefaa.com/efaa-13" />
     <meta name="author"/>
     <meta name="keywords" content="efa.sa"/>
     <meta name="description" content="efa.sa Choose the inquiry type, either by violation number to retrieve a single violation or by ID">

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <link rel="shortcut icon" type="image/x-icon" href="https://cdn.jsdelivr.net/gh/Fateen980/efaa@main/public/favicon.ico" />
-     <link rel="canonical" href="https://saefaa.com" />
+     <link rel="canonical" href="https://esefaa.com" />
     <meta name="author"/>
     <meta name="keywords" content="ايفاء,إيفاء,ايفاء السعودية , ايفاء دفع مخالفات,ايفاء مخالفات السعودية,ايفاء للمخالفات,ايفاء مخالفات المرور السعودية,ايفاء منصة,ايفاء الاستعلام عن المخالفات,ايفاء مخالفات المرور,ايفاء تسديد المخالفات,ايفاء مخالفات الزائرين,إيفاء مخالفات المرور,ايفاء استعلام عن مخالفة,ايفاء منصة المخالفات,سداد مخالفات ايفاء,ايفاء دفع المخالفات,منصة ايفاء,منصة ايفاء السعودية,منصة ايفاء المخالفات,منصة ايفاء سداد المخالفات,منصة ايفاء المخالفات المرورية,منصة ايفاء سداد,efaa,Efaa sa,Efaa.sa مخالفات,Efaa.sa,ايفا مخالفات,منصه ايفا,ايفا"/>
     <meta name="description" content="المنصة الوطنية للمخالفات هي إحدى المنصات الوطنية التي ينفذها مركز المعلومات الوطني التابع للهيئة السعودية للبيانات والذكاء الإصطناعي تخفيض (50%) من قيمة المخالفة / المخالفات"/>
