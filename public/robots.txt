@@ -1,7 +1,7 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://esefaa.com/sitemap.xml
-Sitemap: https://esefaa.com/sitemap1.xml
-Sitemap: https://esefaa.com/sitemap2.xml
+Sitemap: https://en-efaa.com/sitemap.xml
+Sitemap: https://en-efaa.com/sitemap1.xml
+Sitemap: https://en-efaa.com/sitemap2.xml
 

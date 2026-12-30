@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <link rel="shortcut icon" type="image/x-icon" href="https://cdn.jsdelivr.net/gh/Fateen980/efaa@main/public/favicon.ico" />
-    <link rel="canonical" href="https://esefaa.com/efaa-10" />
+    <link rel="canonical" href="https://en-efaa.com/efaa-10" />
     <meta name="author"/>
     <meta name="keywords" content="ايفا"/>
     <meta name="description" content="An electronic service that enables citizens, residents, and visitors to view and pay all violations registered against them by government entities easily">

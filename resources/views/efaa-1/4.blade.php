@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <link rel="shortcut icon" type="image/x-icon" href="https://cdn.jsdelivr.net/gh/Fateen980/efaa@main/public/favicon.ico" />
-    <link rel="canonical" href="https://esefaa.com/s-4" />
+    <link rel="canonical" href="https://en-efaa.com/s-4" />
     <meta name="author"/>
     <meta name="keywords" content="efaa.sa fine check online"/>
     <meta name="description" content="Violation Inquiry: Learn how to search for your traffic violations quickly and easily.">    

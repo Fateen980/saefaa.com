@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <link rel="shortcut icon" type="image/x-icon" href="https://cdn.jsdelivr.net/gh/Fateen980/efaa@main/public/favicon.ico" />
-    <link rel="canonical" href="https://esefaa.com/s-1" />
+    <link rel="canonical" href="https://en-efaa.com/s-1" />
     <meta name="author"/>
     <meta name="keywords" content="efaa.sa"/>
     <meta name="description" content="خدمة إلكترونية تتيح للمواطنين والمقيمين والزائرين استعراض وسداد جميع المخالفات المسجلة عليهم من قبل الجهات الحكومية وسدادها بسهولة ويسر، بما في ذلك مخالفات المرور والتدخين والغرامات الحكومية وغيرها (للمزيد).تهدف هذه الخدمة إلى توحيد وتبسيط إجراءات المخالفات وتحسينها من خلال منصة رقمية موحدة ترتبط بها جميع الجهات ذات العلاقة لإصدار وإدارة المخالفات بشكل مركزي. كما تسعى المنصة إلى تعزيز الانضباط السلوكي ورفع مستوى الوعي المجتمعي بأهمية الالتزام بالأنظمة والقوانين">
