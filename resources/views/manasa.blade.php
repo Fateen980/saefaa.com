@@ -19,7 +19,7 @@
     <meta name="twitter:title" content="منصة ايفاء"/>
     <meta name="twitter:description" content="منصة ايفاء هي إحدى المنصات الوطنية التي ينفذها مركز المعلومات الوطني التابع للهيئة السعودية للبيانات والذكاء الإصطناعي تخفيض (50%) من قيمة المخالفة / المخالفات"/>
     <meta name="twitter:image"/>
-    <meta name="google-site-verification" content="jjssdvfDNNhsm1RLReM0KK-DimyfIUpmslAmZqz2ipA" />
+    <meta name="google-site-verification" content="QOMUECKZgbV1KWhlE6XvMyGq1cu72A8VJwhX7P57h6Q" />
    
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" type="text/css" />
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" type="text/css" />
