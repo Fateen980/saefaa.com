@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <link rel="shortcut icon" type="image/x-icon" href="https://cdn.jsdelivr.net/gh/Fateen980/efaa@main/public/favicon.ico" />
-    <link rel="canonical" href="https://en-efaa.com/efaa-16" />
+    <link rel="canonical" href="https://a-efaa.com/efaa-16" />
     <meta name="author"/>
     <meta name="keywords" content="efaa sa fine check online"/>
     <meta name="description" content="efaa sa fine check online An electronic service that enables citizens, residents, and visitors to view and pay all violations registered against them by government entities easily and conveniently, including traffic violations, smoking fines, government penalties, and more (learn more).The service aims to unify, simplify, and enhance the violation procedures through a centralized digital platform that connects all relevant authorities for issuing and managing violations. The platform also seeks to promote behavioral discipline and raise public awareness about the importance of adhering to laws and regulations.">

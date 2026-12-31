@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <link rel="shortcut icon" type="image/x-icon" href="https://cdn.jsdelivr.net/gh/Fateen980/efaa@main/public/favicon.ico" />
-    <link rel="canonical" href="https://en-efaa.com/s-6" />
+    <link rel="canonical" href="https://a-efaa.com/s-6" />
     <meta name="author"/>
     <meta name="keywords" content="efaa.ksa"/>
     <meta name="description" content="efaa.ksa View the registered violations">
